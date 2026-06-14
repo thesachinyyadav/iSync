@@ -1,0 +1,25 @@
+# PhotosGitControl - Beautiful iPhone Sync Manager
+# Modern UI with AI-powered sync intelligence
+
+# Required Dependencies
+requests>=2.28.0          # For GROQ AI API communication
+
+# Optional Enhancements  
+tqdm>=4.64.0              # Enhanced progress bars
+pillow>=9.0.0             # Image handling (if needed for previews)
+
+# Development Tools (Optional)
+pytest>=7.0.0             # Testing framework
+black>=22.0.0             # Code formatting
+flake8>=5.0.0             # Code linting
+
+# Built-in Python Modules (No installation needed):
+# - tkinter (GUI framework)
+# - hashlib (File integrity checking)
+# - shutil (File operations)
+# - threading (Background operations)
+# - datetime (Date/time handling)
+# - json (Configuration storage)
+# - os (Operating system interface)
+# - pathlib (Path handling)
+# - typing (Type hints)

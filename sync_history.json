@@ -1,0 +1,14 @@
+{
+  "sync_sessions": [
+    {
+      "files_synced": 0,
+      "bytes_synced": 0,
+      "duration_seconds": 0,
+      "source_path": "E:/iPhone",
+      "dest_path": "D:/iPhone",
+      "timestamp": "2025-10-11T17:51:11.336350"
+    }
+  ],
+  "file_hashes": {},
+  "last_sync": "2025-10-11T17:51:11.336350"
+}
